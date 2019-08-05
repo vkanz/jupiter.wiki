@@ -1,5 +1,6 @@
 # Learning PostgreSQL
-(см. http://www.postgresqltutorial.com/psql-commands/)
+
+(см. [17 Practical psql Commands That You Don’t Want To Miss](http://www.postgresqltutorial.com/psql-commands/))
 ## Создание БД, схемы, пользователя (под администратором)
 
 * Подключение под пользователем postgres (пароль был задан при установке)
