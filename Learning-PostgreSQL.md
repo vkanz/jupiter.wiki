@@ -4,7 +4,7 @@
 
 * Подключение под пользователем postgres (пароль был задан при установке)
 <pre>>psql -U postgres </pre>
-* Установка кодовой страницы (см. также "Кириллица в psql под Windows":https://iu5bmstu.ru/index.php/PostgreSQL_-_Кириллица_в_psql_под_Windows)
+* Установка кодовой страницы (см. также ["Кириллица в psql под Windows"](https://iu5bmstu.ru/index.php/PostgreSQL_-_Кириллица_в_psql_под_Windows))
 <pre>=# \! chcp 1251</pre>
 * Создание БД Shturman3
 <pre>=# create database "Shturman3"; </pre>
