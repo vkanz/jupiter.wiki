@@ -1,6 +1,8 @@
 # Guid
 
 * [Документация](https://www.postgresql.org/docs/current/uuid-ossp.html)
+* Проверка доступных расширений `select * from pg_extension;`
+* Проверка установленных расширений `select * from pg_available_extensions;`
 * Установка расширения `create extension "uuid-ossp"`
 * Использование
 <pre>
