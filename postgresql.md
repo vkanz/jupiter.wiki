@@ -2,3 +2,4 @@
 
 * [Документация](https://postgrespro.ru/docs/postgresql/11/index)
 * [Изучение](Learning-PostgreSQL)
+* [GUID](pg_guid)
