@@ -3,6 +3,7 @@
 * Установка расширения `create extension "uuid-ossp"`
 * Использование
 <pre>
+select uuid_generate_v4()
 create table t(id integer, id2 uuid not null default uuid_generate_v4())
 insert into t values (1)
 select * from t
