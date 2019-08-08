@@ -1,5 +1,6 @@
 # Guid
 
+* [Документация](https://www.postgresql.org/docs/current/uuid-ossp.html)
 * Установка расширения `create extension "uuid-ossp"`
 * Использование
 <pre>
