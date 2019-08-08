@@ -1,6 +1,7 @@
 # Script Any Table, Temp Table or Object(Procedure Function Synonym View Table Trigger)
 
 [Последняя версия здесь](http://www.stormrage.com/SQLStuff/sp_GetDDL_Latest.txt)
+(с object'ами что-то не очень...)
 
 <pre>
 USE master;
