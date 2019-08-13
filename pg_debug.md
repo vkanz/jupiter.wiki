@@ -6,6 +6,7 @@
 и перезагрузить сервер.
 
 * Direct Debugging
-`pgAdmin4 -> <procedure> -> right-click -> Debugging`
+`pgAdmin4 -> procedure -> right-click -> Debugging -> Debug`
 * In-context Debugging
-data\postgresql.conf
+`pgAdmin4 -> procedure -> right-click -> Debugging -> Set breakpoint`
+
