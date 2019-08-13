@@ -10,3 +10,4 @@
 * In-context Debugging
 `pgAdmin4 -> procedure -> right-click -> Debugging -> Set breakpoint`
 
+[pgAdmin4 - документация](https://www.pgadmin.org/docs/pgadmin4/development/debugger.html)
