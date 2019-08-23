@@ -4,4 +4,4 @@
 * [Изучение](Learning-PostgreSQL)
 * [GUID](pg_guid)
 * [Отладка](pg_debug)
-* pg_information_schema
+* [pg_information_schema](pg_information_schema)
