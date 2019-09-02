@@ -40,6 +40,9 @@
 * Выход
 <pre>=> \q</pre>
 
+## Какие запросы делает psql?
+If you want to know which queries does psql run when you do \dt+ or \d+ customers, just run it with -E
+
 ## Системные
 * Кто подключен?
 <pre>select pid, * from pg_stat_activity where datname = 'Shturman3'</pre>
