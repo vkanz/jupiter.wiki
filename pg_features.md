@@ -1,4 +1,5 @@
 [crosstab()](https://stackoverflow.com/questions/3002499/postgresql-crosstab-query/)
+https://dba.stackexchange.com/questions/71236/pull-data-from-multiple-tables-in-a-view-or-function
 
 > CREATE EXTENSION IF NOT EXISTS tablefunc;
 
