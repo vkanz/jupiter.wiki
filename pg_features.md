@@ -22,3 +22,6 @@ https://dba.stackexchange.com/questions/71236/pull-data-from-multiple-tables-in-
 >     FROM   tbl
 >     ORDER  BY 1,2'  -- needs to be "ORDER BY 1,2" here
 >    ) AS ct ("Section" text, "Active" int, "Inactive" int);
+
+**Session ID**
+select pg_backend_pid()
