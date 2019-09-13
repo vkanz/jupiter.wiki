@@ -1,0 +1,7 @@
+{| class="wikitable"
+! SQL Server
+! PostgreSQL
+|-
+| USE myschema
+| SET search_path TO myschema,public;
+|}
