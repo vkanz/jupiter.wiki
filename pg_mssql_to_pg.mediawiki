@@ -4,4 +4,6 @@
 |-
 | USE myschema
 | SET search_path TO myschema,public;
+| datediff(second, '20190901 11:00', sysdatetime()) 
+| extract(epoch from (now() - '20190901 11:00'))
 |}
